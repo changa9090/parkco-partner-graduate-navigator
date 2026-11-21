@@ -902,14 +902,14 @@
         status = "unregistered_under12_can_register";
         badgeKo = "현재 무등록 상태로 동거 " + months + "개월 미달 · " + state + " 주정부 관계등록 또는 혼인신고 필요";
         badgeEn = "Unregistered & Only " + months + " Months Cohabitation · Register in " + state + " or Marry";
-        detailKo = "혼인신고와 관계등록 없이 동거 " + months + "개월 상태에서 그대로 접수하면 reg 2.03A 미충족으로 거절됩니다. 다행히 " + state + "는 관계등록 면제 인정 주이므로 접수 전후 " + state + " 출생사망혼인등록소(BDM) 관계등록을 완료하거나 법적 혼인신고를 진행하면 12개월 요건을 적법하게 면제받을 수 있습니다.";
-        detailEn = "Lodging unregistered at " + months + " months risks refusal under reg 2.03A(3). Because " + state + " is a prescribed state, registering your relationship with " + state + " BDM or marrying waives the 12-month rule.";
+        detailKo = "혼인신고와 관계등록 없이 동거 " + months + "개월 상태에서 그대로 접수하면 reg 2.03A 미충족으로 거절됩니다. 다행히 " + state + "는 관계등록 면제 인정 주이므로 접수 전후 " + state + " 출생사망혼인등록소(BDM) 관계등록을 완료하거나 법적 혼인신고를 진행하면 12개월 요건을 적법하게 면제받을 수 있습니다. 다만 강력하고 인도적인 사정(compelling and compassionate circumstances)을 입증하거나(reg 2.03A(3)(b)), 인도주의 영주비자 소지자·신청자와의 관계(reg 2.03A(4))라면 12개월 요건이 적용되지 않을 수 있으니 접수 전에 변호사 검토를 받으십시오.";
+        detailEn = "Lodging unregistered at " + months + " months risks refusal under reg 2.03A(3). Because " + state + " is a prescribed state, registering your relationship with " + state + " BDM or marrying waives the 12-month rule. Exception: the 12-month rule does not apply if you can establish compelling and compassionate circumstances (reg 2.03A(3)(b)) or the relationship is with a holder or applicant of a permanent humanitarian visa (reg 2.03A(4)); get legal review before lodging.";
       } else {
         status = "unregistered_under12_wa_nt";
         badgeKo = "거절 위험 경고 (" + state + " · 동거 " + months + "개월) · 12개월 요건 미달 및 관계등록 면제 불가";
         badgeEn = "High Refusal Risk (" + state + " · " + months + " Months) · Under 12 Months & No State Waiver";
-        detailKo = state + "에서는 주정부 관계등록을 통한 12개월 면제가 인정되지 않습니다. 현재 " + months + "개월 동거 상태에서 사실혼 비자를 접수하면 거절 위험이 매우 높으므로 만 12개월 요건을 모두 채우거나 법적 혼인신고(s 5F) 후 접수하시기 바랍니다.";
-        detailEn = state + " has no prescribed relationship register exemption under reg 2.03A(5). Do not lodge an unregistered de facto partner visa at " + months + " months; complete 12 months or legally marry first.";
+        detailKo = state + "에서는 주정부 관계등록을 통한 12개월 면제가 인정되지 않습니다. 현재 " + months + "개월 동거 상태에서 사실혼 비자를 접수하면 거절 위험이 매우 높으므로 만 12개월 요건을 모두 채우거나 법적 혼인신고(s 5F) 후 접수하시기 바랍니다. 다만 강력하고 인도적인 사정(compelling and compassionate circumstances)을 입증하거나(reg 2.03A(3)(b)), 인도주의 영주비자 소지자·신청자와의 관계(reg 2.03A(4))라면 12개월 요건이 적용되지 않을 수 있으니 접수 전에 변호사 검토를 받으십시오.";
+        detailEn = state + " has no prescribed relationship register exemption under reg 2.03A(5). Do not lodge an unregistered de facto partner visa at " + months + " months; complete 12 months or legally marry first. Exception: the 12-month rule does not apply if you can establish compelling and compassionate circumstances (reg 2.03A(3)(b)) or the relationship is with a holder or applicant of a permanent humanitarian visa (reg 2.03A(4)); get legal review before lodging.";
       }
     }
 
@@ -1012,8 +1012,8 @@
       /* 485 checks */
       if (stream !== "485_second" && (currentVisa === "600_visitor" || currentVisa === "417_462_whm" || currentVisa === "offshore_outside")) {
         issues.push({
-          ko: "최근 6개월 내 학생 비자(500) 보유 및 온쇼어 신청 요건 주의(Sch 1 Item 1229(4)(a)(ii)-(iii)): 최초 485 주신청자는 원칙적으로 호주 국내에 체류 중이어야 하며 신청 전 최근 6개월 이내에 적격 학생 비자(Subclass 500)를 보유했어야 합니다.",
-          en: "Recent Student Visa & Onshore Requirement Warning (Sch 1 Item 1229(4)(a)(ii)-(iii)): Primary 485 applicants must generally be in Australia and have held an eligible Subclass 500 Student visa within the 6 months before lodgement."
+          ko: "최근 6개월 내 학생 비자(500) 보유 및 온쇼어 신청 요건 주의(Sch 1 Item 1229(4)(a)(ii)-(iii)): 최초 485 주신청자는 원칙적으로 호주 국내에 체류 중이어야 하며 신청 전 최근 6개월 이내에 적격 학생 비자(Subclass 500)를 보유했어야 합니다. 방문(600)·워홀(417/462) 비자 소지자도 최근 6개월 안에 500을 보유했고 지금 호주에서 실질 비자를 갖고 있다면 신청할 수 있으니, 해당하면 이 경고는 무시하셔도 됩니다.",
+          en: "Recent Student Visa & Onshore Requirement Warning (Sch 1 Item 1229(4)(a)(ii)-(iii)): Primary 485 applicants must generally be in Australia and have held an eligible Subclass 500 Student visa within the 6 months before lodgement. Visitor (600) or WHM (417/462) holders can still apply if they held a 500 in the last 6 months and now hold a substantive visa in Australia; if that is you, this warning does not apply."
         });
       } else if (stream === "485_second" && currentVisa !== "485_current") {
         issues.push({
