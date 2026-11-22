@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T22:47:24Z",
+  "generated_at": "2026-11-22T21:50:52Z",
   "official_email": "enquiry@parkcolawyers.com",
   "vac_schedule": {
     "partner_820_801": {
@@ -43,7 +43,7 @@
       "http_status": 200,
       "bytes": 247792,
       "method": "dha-json-api-post",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "0ab169e8525c9030d1815ec12767425367481ccc9d4051bbdd38f7328bf4f00f",
       "sha256_prefix": "0ab169e8525c9030",
       "extracted_figures": [
@@ -63,7 +63,7 @@
       "http_status": 200,
       "bytes": 3581175,
       "method": "frl-legis-store-c291-F2026C01194",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "2fbcc5ba6182a19b2a890e5302d4f7c21fed5ed97c6e529969b6216b5aeda10a",
       "sha256_prefix": "2fbcc5ba6182a19b",
       "extracted_figures": [
@@ -82,7 +82,7 @@
       "http_status": 200,
       "bytes": 3581175,
       "method": "frl-legis-store-c291-F2026C01194",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "2fbcc5ba6182a19b2a890e5302d4f7c21fed5ed97c6e529969b6216b5aeda10a",
       "sha256_prefix": "2fbcc5ba6182a19b",
       "extracted_figures": [
@@ -101,7 +101,7 @@
       "http_status": 200,
       "bytes": 3581175,
       "method": "frl-legis-store-c291-F2026C01194",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "2fbcc5ba6182a19b2a890e5302d4f7c21fed5ed97c6e529969b6216b5aeda10a",
       "sha256_prefix": "2fbcc5ba6182a19b",
       "extracted_figures": [
@@ -118,9 +118,9 @@
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1302599,
+      "bytes": 1302363,
       "method": "https-direct-live",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "1f5b254ca50e5175d8a7d53db3213463d0a507a717bf8c8e492468cf6e0811b6",
       "sha256_prefix": "1f5b254ca50e5175",
       "extracted_figures": [
@@ -139,7 +139,7 @@
       "http_status": 200,
       "bytes": 107428,
       "method": "https-direct-live",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "c0611dc8346edeee844a9bf3094b87ce671122198428f487530fc290afb7e757",
       "sha256_prefix": "c0611dc8346edeee",
       "extracted_figures": [
@@ -156,11 +156,11 @@
       "url": "https://immi.homeaffairs.gov.au/citizenship/citizenship-processing-times/citizenship-processing-times",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1319215,
+      "bytes": 1318876,
       "method": "dha-citizenship-pageschema-live",
-      "last_checked": "2026-11-17T22:47:24Z",
-      "sha256": "1c5ca1a0ce2cde7b73b0972cf275cd3d5c5f4822c925fcf041e4f1f2fc049fac",
-      "sha256_prefix": "1c5ca1a0ce2cde7b",
+      "last_checked": "2026-11-22T21:50:52Z",
+      "sha256": "74b677266bf41b0635ea5e76fbd484b9b500b41690e9b8af49c7cd25bb0c4551",
+      "sha256_prefix": "74b677266bf41b06",
       "extracted_figures": [
         "Conferral Decision (p50/p90): 42d / 5m · Total to Ceremony: 7m / 11m",
         "Conferral On-Hand Inventory: 47,970 (Monthly received: 22,723) · Fee: $595 / $85 (Form 1300t)",
@@ -178,7 +178,7 @@
       "http_status": 200,
       "bytes": 974695,
       "method": "art-caseload-pdf-live",
-      "last_checked": "2026-11-17T22:47:24Z",
+      "last_checked": "2026-11-22T21:50:52Z",
       "sha256": "fe57c01188167f6b483a406502dcf1744bf676391240347d1fdc45c8a30ddecb",
       "sha256_prefix": "fe57c01188167f6b",
       "extracted_figures": [
