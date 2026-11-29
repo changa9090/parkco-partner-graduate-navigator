@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-22T21:50:52Z",
+  "generated_at": "2026-11-29T21:50:01Z",
   "citizenship": {
     "status": "verified_ok",
     "http_status": 200,
-    "bytes": 1318876,
-    "sha256": "74b677266bf41b0635ea5e76fbd484b9b500b41690e9b8af49c7cd25bb0c4551",
-    "sha256_prefix": "74b677266bf41b06",
+    "bytes": 1326408,
+    "sha256": "b8fe020d5634f3519490d34ef18e547b857d82605179ac556431ad5d9a2d9232",
+    "sha256_prefix": "b8fe020d5634f351",
     "method": "dha-citizenship-pageschema-live",
     "url": "https://immi.homeaffairs.gov.au/citizenship/citizenship-processing-times/citizenship-processing-times",
     "source_updated_label": "16 October 2026",
